@@ -1,0 +1,186 @@
+{
+  "configVersion": 1,
+  "timestamp": 1764948504919,
+  "index": "/pwatestdeploy/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/pwatestdeploy/favicon.ico",
+        "/pwatestdeploy/index.html",
+        "/pwatestdeploy/main-OJHZKRO6.js",
+        "/pwatestdeploy/manifest.webmanifest",
+        "/pwatestdeploy/polyfills-B6TNHZQ6.js",
+        "/pwatestdeploy/styles-5INURTSO.css"
+      ],
+      "patterns": [
+        "https:\\/\\/cdn\\.jsdelivr\\.net\\/npm\\/bootstrap@5\\.0\\.2\\/dist\\/css\\/bootstrap\\.min\\.css"
+      ]
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/pwatestdeploy/assets/icons/apple-icon-180.png",
+        "/pwatestdeploy/assets/icons/apple-splash-1125-2436.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-1136-640.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-1170-2532.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-1179-2556.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-1206-2622.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-1242-2208.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-1242-2688.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-1260-2736.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-1284-2778.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-1290-2796.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-1320-2868.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-1334-750.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-1488-2266.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-1536-2048.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-1620-2160.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-1640-2360.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-1668-2224.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-1668-2388.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-1792-828.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-2048-1536.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-2048-2732.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-2160-1620.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-2208-1242.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-2224-1668.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-2266-1488.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-2360-1640.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-2388-1668.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-2436-1125.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-2532-1170.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-2556-1179.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-2622-1206.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-2688-1242.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-2732-2048.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-2736-1260.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-2778-1284.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-2796-1290.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-2868-1320.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-640-1136.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-750-1334.jpg",
+        "/pwatestdeploy/assets/icons/apple-splash-828-1792.jpg",
+        "/pwatestdeploy/assets/icons/icon-192.png",
+        "/pwatestdeploy/assets/icons/icon-512.png",
+        "/pwatestdeploy/assets/icons/manifest-icon-192.maskable.png",
+        "/pwatestdeploy/assets/icons/manifest-icon-512.maskable.png",
+        "/pwatestdeploy/icons/icon-128x128.png",
+        "/pwatestdeploy/icons/icon-144x144.png",
+        "/pwatestdeploy/icons/icon-152x152.png",
+        "/pwatestdeploy/icons/icon-192x192.png",
+        "/pwatestdeploy/icons/icon-384x384.png",
+        "/pwatestdeploy/icons/icon-512x512.png",
+        "/pwatestdeploy/icons/icon-72x72.png",
+        "/pwatestdeploy/icons/icon-96x96.png"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [
+    {
+      "name": "photos-api",
+      "patterns": [
+        "\\/pwatestdeploy\\/https\\/\\/picsum\\.photos\\/.*"
+      ],
+      "strategy": "freshness",
+      "maxSize": 100,
+      "maxAge": 3600000,
+      "timeoutMs": 2000,
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "version": 1
+    }
+  ],
+  "hashTable": {
+    "/pwatestdeploy/assets/icons/apple-icon-180.png": "0666f63f940c1ae507d5c009844e08185df8bf1f",
+    "/pwatestdeploy/assets/icons/apple-splash-1125-2436.jpg": "a68da597c44e61d84e65f19d5d9a356b7d00ee44",
+    "/pwatestdeploy/assets/icons/apple-splash-1136-640.jpg": "e16f56551c0af0a1f87b56e7da51aeb9bc8302bf",
+    "/pwatestdeploy/assets/icons/apple-splash-1170-2532.jpg": "2a7d300eb6c8de3b8037f4e466185b940ea95307",
+    "/pwatestdeploy/assets/icons/apple-splash-1179-2556.jpg": "fffc4e0613f642e9e148669e01b2625257fc12dd",
+    "/pwatestdeploy/assets/icons/apple-splash-1206-2622.jpg": "ff107edb5ff605bd4ec043cd6453e0b787c72c92",
+    "/pwatestdeploy/assets/icons/apple-splash-1242-2208.jpg": "ff569b7e1ad8060eee6acb63adf1ddead5d23fdd",
+    "/pwatestdeploy/assets/icons/apple-splash-1242-2688.jpg": "446e8980438d0ea5a1874c6786bf2d0a04a079cb",
+    "/pwatestdeploy/assets/icons/apple-splash-1260-2736.jpg": "8d564d62310413281283b90ca44c87d0e07d60d5",
+    "/pwatestdeploy/assets/icons/apple-splash-1284-2778.jpg": "ededdea0bbaa09fb6e30c15ea8d6189e892d9b64",
+    "/pwatestdeploy/assets/icons/apple-splash-1290-2796.jpg": "0afc07033bdec8bbe1ad1203daf13d825817d85e",
+    "/pwatestdeploy/assets/icons/apple-splash-1320-2868.jpg": "a238f5a514a2614aeff0a5bb746c1fa3fecf3700",
+    "/pwatestdeploy/assets/icons/apple-splash-1334-750.jpg": "49831cd175ed56ca10d8b33d4279ab4991e791c8",
+    "/pwatestdeploy/assets/icons/apple-splash-1488-2266.jpg": "334e682dc5f1407e445c8449a3d9a487951f68be",
+    "/pwatestdeploy/assets/icons/apple-splash-1536-2048.jpg": "50e7f845d0c007355437604c2a6e8075c3563400",
+    "/pwatestdeploy/assets/icons/apple-splash-1620-2160.jpg": "1bb9902d9569b0a9fe658b8598550efaced22125",
+    "/pwatestdeploy/assets/icons/apple-splash-1640-2360.jpg": "a710ed10f11ebda2a4cd2d81b665aa0b27ffc2ac",
+    "/pwatestdeploy/assets/icons/apple-splash-1668-2224.jpg": "06c08664eeccb6c3bcf9ebe0d1f386f4c135cfd0",
+    "/pwatestdeploy/assets/icons/apple-splash-1668-2388.jpg": "3b2fa3b49968418daf17a53f74b8ca7d16dfed6b",
+    "/pwatestdeploy/assets/icons/apple-splash-1792-828.jpg": "39af41ed81543cac3f1bf8372797f3a9de096017",
+    "/pwatestdeploy/assets/icons/apple-splash-2048-1536.jpg": "e1bd006adf16f3d5e7c61fa3d1de4ff6af924107",
+    "/pwatestdeploy/assets/icons/apple-splash-2048-2732.jpg": "2c2d3a6954170dcebfdf3851fabbe7db636f40b4",
+    "/pwatestdeploy/assets/icons/apple-splash-2160-1620.jpg": "82537b284a6396a517d2f08c5e1d2c1375f9fb82",
+    "/pwatestdeploy/assets/icons/apple-splash-2208-1242.jpg": "d8c488e310d6a7cb63b2c59a3a018c745fd4de54",
+    "/pwatestdeploy/assets/icons/apple-splash-2224-1668.jpg": "4d0c31bc79384ea77fcf2e390010f867e2977aad",
+    "/pwatestdeploy/assets/icons/apple-splash-2266-1488.jpg": "07391b6c7db927e27af3e7e5f4cac0f262d9e1f9",
+    "/pwatestdeploy/assets/icons/apple-splash-2360-1640.jpg": "b6bbf25b94c7ab36734a5ce662728a9c7e385878",
+    "/pwatestdeploy/assets/icons/apple-splash-2388-1668.jpg": "b2943416aad0c43805871357874f671ee3ae7022",
+    "/pwatestdeploy/assets/icons/apple-splash-2436-1125.jpg": "49642a6132c3e22b6dd9eb8d457c2b36ff74402d",
+    "/pwatestdeploy/assets/icons/apple-splash-2532-1170.jpg": "5270ada30210820e528234313434f326e8249541",
+    "/pwatestdeploy/assets/icons/apple-splash-2556-1179.jpg": "72466228bad2494a78a00282be0b6dafdadf6850",
+    "/pwatestdeploy/assets/icons/apple-splash-2622-1206.jpg": "3c033108ca46d3b19399e1fd8673f0b0009e047a",
+    "/pwatestdeploy/assets/icons/apple-splash-2688-1242.jpg": "7fe0a87586c2b8966756ecd80dd03990aa301c7f",
+    "/pwatestdeploy/assets/icons/apple-splash-2732-2048.jpg": "9ad62bb93baa94feb0021699616c70a3b102422a",
+    "/pwatestdeploy/assets/icons/apple-splash-2736-1260.jpg": "9c4e2bf8729521f88d2d77190b5f411745ef850b",
+    "/pwatestdeploy/assets/icons/apple-splash-2778-1284.jpg": "b57edbd5b6b2f5bc4fa0a8cee435b049dfce1f03",
+    "/pwatestdeploy/assets/icons/apple-splash-2796-1290.jpg": "f68aa4521dae129cebce54e107cea9a1eaa55f52",
+    "/pwatestdeploy/assets/icons/apple-splash-2868-1320.jpg": "21cddda6434c41d98bbe456c75141014743798a4",
+    "/pwatestdeploy/assets/icons/apple-splash-640-1136.jpg": "c1b9d0f01144aff5de5a1b0e0c1d7ce246e3fe8e",
+    "/pwatestdeploy/assets/icons/apple-splash-750-1334.jpg": "ac274e50ab71fa4c27605ca3e78f1c0995a6d99e",
+    "/pwatestdeploy/assets/icons/apple-splash-828-1792.jpg": "675b1c59a616226c0a4566dc95f7c1d3ec79f9e7",
+    "/pwatestdeploy/assets/icons/icon-192.png": "4629d48eb2bbeec53294b3a3c23aa0c47d7d3520",
+    "/pwatestdeploy/assets/icons/icon-512.png": "4629d48eb2bbeec53294b3a3c23aa0c47d7d3520",
+    "/pwatestdeploy/assets/icons/manifest-icon-192.maskable.png": "695f00f5ec2edee5ab3e2a6e2163c8cd54f661f5",
+    "/pwatestdeploy/assets/icons/manifest-icon-512.maskable.png": "0d42db299100534a39f0f21075358b9d1a259dde",
+    "/pwatestdeploy/favicon.ico": "9c39f434fe1261f68c5e3eefdf734630d99c5670",
+    "/pwatestdeploy/icons/icon-128x128.png": "f912963bdc6d5a38d8f1dd0afbaab2ce8d657acb",
+    "/pwatestdeploy/icons/icon-144x144.png": "b155fd5f2fd5d2ea7760721063003c4cd95fd783",
+    "/pwatestdeploy/icons/icon-152x152.png": "eae6e0f0c8afb8aaae339e2a569b43e9238e5e6c",
+    "/pwatestdeploy/icons/icon-192x192.png": "15c4180454633880d98674aa7394656196c91584",
+    "/pwatestdeploy/icons/icon-384x384.png": "94a915751ef6c9282df9aea405ad679230631814",
+    "/pwatestdeploy/icons/icon-512x512.png": "1de182f76f7329dfa8f9fcdd1fdcdd695bea6a99",
+    "/pwatestdeploy/icons/icon-72x72.png": "aa88a6096bd973be7f6d7a5489bfa6bc2463f8c4",
+    "/pwatestdeploy/icons/icon-96x96.png": "7fb8f59c30ce2ff12c700321a0b39e14b3dc8f95",
+    "/pwatestdeploy/index.html": "dabdf4793c0ccf545cadfa05e03aab9cad7d0413",
+    "/pwatestdeploy/main-OJHZKRO6.js": "b3aa5927702c40d0452f7d039b9bfd1cee2ad039",
+    "/pwatestdeploy/manifest.webmanifest": "b6c3d3270ad4fa2091c6086a16c10cec0cd601d3",
+    "/pwatestdeploy/polyfills-B6TNHZQ6.js": "bf76ac291d7f51c1139b7edcf86b359a30c08c64",
+    "/pwatestdeploy/styles-5INURTSO.css": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
